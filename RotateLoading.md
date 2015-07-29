@@ -25,4 +25,5 @@ Add RingButton to your xml.
 
 ```
 When start() is called, the view of loading will show.
+
 When stop() is called, the view of loading will disappear.
