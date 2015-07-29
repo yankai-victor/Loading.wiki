@@ -1,4 +1,4 @@
-Loading
+RotateLoading
 ================
 RotateLoading is a nice progressbar.
 
