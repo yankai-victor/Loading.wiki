@@ -21,9 +21,7 @@ Add RingButton to your xml.
   <com.victor.loading.book.BookLoading
         android:id="@+id/bookloading"
         android:layout_width="150dp"
-        android:layout_height="100dp"
-        app:loading_width="5dp"
-        android:layout_centerInParent="true"/>
+        android:layout_height="100dp"/>
 
 ```
 
