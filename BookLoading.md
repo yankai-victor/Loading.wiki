@@ -10,6 +10,10 @@ The idea was inspired by this gif in [Dribbble](https://dribbble.com/shots/20865
 ![](https://github.com/yankai-victor/Loading/blob/master/images/book_loading_dribbble.gif)
 
 
+And the effect is here
+
+![](https://github.com/yankai-victor/Loading/blob/master/images/BookLoading.gif)
+
 Usage
 =======
 Add RingButton to your xml.
