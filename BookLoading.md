@@ -16,7 +16,7 @@ And the effect is here
 
 Usage
 =======
-Add RingButton to your xml.
+Add BookLoading to your xml.
 ```
   <com.victor.loading.book.BookLoading
         android:id="@+id/bookloading"
