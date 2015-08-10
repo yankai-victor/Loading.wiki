@@ -14,7 +14,7 @@ And the effect is here.
 
 Usage
 ====
-Add RingButton to your xml.
+Add RotateLoading to your xml.
 ```
   <com.victor.loading.rotate.RotateLoading
         android:id="@+id/rotateloading"
