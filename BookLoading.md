@@ -28,3 +28,12 @@ Add BookLoading to your xml.
 When start() is called, the animation will start.
 
 When stop() is called, the animation will stop after the animation is finished.
+
+If you want to change the color, you can edit the color.xml
+```
+<resources>
+    <color name="book_loading_background">#ffffff</color>
+    <color name="book_loading_book">#ff33b5e5</color>
+    <color name="book_loading_page">#ffffff</color>
+</resources>
+```
