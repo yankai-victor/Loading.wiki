@@ -21,6 +21,7 @@ Add RotateLoading to your xml.
         android:layout_width="80dp"
         android:layout_height="80dp"
         app:loading_width="5dp"
+        app:loading_color="#ffffff"
         android:layout_centerInParent="true"/>
 
 ```
