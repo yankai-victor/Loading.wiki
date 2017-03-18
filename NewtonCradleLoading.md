@@ -15,6 +15,10 @@ Add NewtonCradleLoading to your xml.
         android:layout_width="wrap_content"
         android:layout_height="150dp"/>
 
+
+ NewtonCradleLoading   newtonCradleLoading=(NewtonCradleLoading)findViewById(R.id.newton_cradle_loading);
+        newtonCradleLoading.start();
+        newtonCradleLoading.setLoadingColor(R.color.colorPrimary);
 ```
 
 When start() is called, the animation will start.
