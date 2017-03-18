@@ -24,7 +24,8 @@ When stop() is called, the animation will stop.
 
 
 # ## example Java code
-` NewtonCradleLoading   newtonCradleLoading = (NewtonCradleLoading)findViewById(R.id.newton_cradle_loading); 
+` NewtonCradleLoading   newtonCradleLoading;
+ newtonCradleLoading = (NewtonCradleLoading)findViewById(R.id.newton_cradle_loading); 
  newtonCradleLoading.start(); 
  newtonCradleLoading.setLoadingColor(R.color.colorPrimary);`
 
