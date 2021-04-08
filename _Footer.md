@@ -1,1 +1,1 @@
-oh my god!
+Wow!
